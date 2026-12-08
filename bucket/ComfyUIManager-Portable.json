@@ -1,11 +1,11 @@
 {
-    "version": "be9158f08132228d9319be1345530a9719c1982a",
+    "version": "57d466f5686c7811fcfb7766a6b4cf916cb4ed88",
     "description": "ComfyUI-Manager. Is an extension designed to enhance the usability of ComfyUI. It offers management functions to install, remove, disable, and enable various custom nodes of ComfyUI. Furthermore, this extension provides a hub feature and convenience functions to access a wide range of information within ComfyUI.",
     "homepage": "https://github.com/ltdrdata/ComfyUI-Manager",
     "license": "GPL-3.0",
     "depends": "ComfyUI-Portable",
     "url": "https://github.com/ltdrdata/ComfyUI-Manager/archive/refs/heads/main.zip",
-    "hash": "dafdda5a4c3eb4f7355bc744999da36118824029487b3e823f0a6ffdc3512b70",
+    "hash": "d70a73263f201510d32701fd03079cc8f6172231b70e1250e18f9ff819aa956c",
     "installer": {
         "script": [
             "$ComfyUIDir = \"$(appdir ComfyUI-Portable)\"",
