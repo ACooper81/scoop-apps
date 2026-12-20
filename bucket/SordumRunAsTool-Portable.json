@@ -1,5 +1,5 @@
 {
-    "version": ".",
+    "version": "1.7",
     "description": "Sordum's RunAsTool. Launch a program as a different user account than the one currently active.",
     "homepage": "https://www.sordum.org/runastool",
     "license": {
@@ -7,7 +7,7 @@
         "url": "https://www.sordum.org/eula/"
     },
     "url": "https://www.sordum.org/files/runastool/RunAsTool.zip",
-    "hash": "d4ccd8a9c3fe5f02391952eaa97d231d2300539b29ea2cddfc1d31acd36ff4d6",
+    "hash": "5b6a9dba1f1a909214f1b8cdcbbe1af5e7207d06d37c00e080c7f58f0300e86a",
     "extract_dir": "RunAsTool",
     "architecture": {
         "64bit": {
