@@ -1,11 +1,11 @@
 {
-    "version": "0.25.266",
+    "version": "0.25.267",
     "description": "Jacket. API Support for your favorite torrent trackers",
     "homepage": "https://github.com/Jackett/Jackett",
     "license": "GPL-2.0-or-later",
     "changelog": "https://github.com/Jackett/Jackett/releases",
-    "url": "https://github.com/Jackett/Jackett/releases/download/v0.25.266/Jackett.Binaries.Windows.zip",
-    "hash": "e51bbd1a9410768095d529065a6a8f855408747867ddde82a8f8412330503dbe",
+    "url": "https://github.com/Jackett/Jackett/releases/download/v0.25.267/Jackett.Binaries.Windows.zip",
+    "hash": "e925286a18d353506023c2941778f535c1d5c5009ae338eac37ab48bc8d06c40",
     "shortcuts": [
         [
             "Jackett\\JackettTray.exe",
