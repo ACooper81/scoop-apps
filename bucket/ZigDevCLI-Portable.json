@@ -1,5 +1,5 @@
 {
-    "version": "0.18.0-dev.2034",
+    "version": "0.18.0-dev.2036",
     "description": "Zig Dev. General-purpose programming language designed for robustness, optimality, and maintainability.",
     "homepage": "https://ziglang.org/",
     "license": "MIT",
@@ -8,9 +8,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://ziglang.org/builds/zig-windows-x86_64-0.18.0-dev.2034+ae71867f6.zip",
-            "hash": "50020d3cd9b207fa0339ff74b7659bfcea3d8dab3ce54884630697e54abe2d27",
-            "extract_dir": "zig-windows-x86_64-0.18.0-dev.2034+ae71867f6"
+            "url": "https://ziglang.org/builds/zig-windows-x86_64-0.18.0-dev.2036+f914f9f60.zip",
+            "hash": "cfaaa7a194fbbe025e2465f681b5abe2aad3efd14a43b016a5b053fadf10f22b",
+            "extract_dir": "zig-windows-x86_64-0.18.0-dev.2036+f914f9f60"
         }
     },
     "bin": "zig.exe",
